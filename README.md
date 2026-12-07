@@ -1,4 +1,4 @@
-*Recovery of bovine-associated metagenome-assembled genomes (MAGs)
+<h1>Recovery of bovine-associated metagenome-assembled genomes (MAGs)</h1>
 
 The MAGs were recovered using KBase:
 - Assembly: metaSPAdes, MEGAHIT, Unicycler
@@ -7,11 +7,13 @@ The MAGs were recovered using KBase:
 - QC: CheckM
 - Taxonomy: GTDB-Tk
 - Annotation: RAST, DRAM
+
 Outside of KBase:
 - Dereplication: CiDDER
 - Phylogeny: FastTree 2
 
-**Contents
+<h2>Contents</h2>
+
 - scripts
   - analyze_metaphlan.R: R script used to analyze MetaPhlAn results
   - tidy_mag_data.R: R script used to organize and analyze MAGs
