@@ -17,6 +17,7 @@ Outside of KBase:
 - scripts
   - analyze_metaphlan.R: R script used to analyze MetaPhlAn results
   - tidy_mag_data.R: R script used to organize and analyze MAGs
+  - ll_bb_wf_slurm_cow_decontam.sh: Bash script to run the metagenomic sequencing data on HPC
 - intermediate_data/mags
   - barrnap_outputs: lists of MAGs containing 16S rRNA gene
   - kbase_exports: a collection of directories containing medium- and high-quality MAGs
