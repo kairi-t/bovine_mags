@@ -1,4 +1,5 @@
-Recovery of bovine-associated metagenome-assembled genomes (MAGs)
+*Recovery of bovine-associated metagenome-assembled genomes (MAGs)
+
 The MAGs were recovered using KBase:
 - Assembly: metaSPAdes, MEGAHIT, Unicycler
 - Binning: MetaBAT2, MaxBin2, and CONCOCT
@@ -10,11 +11,12 @@ Outside of KBase:
 - Dereplication: CiDDER
 - Phylogeny: FastTree 2
 
-Contents
+**Contents
 - scripts
   - analyze_metaphlan.R: R script used to analyze MetaPhlAn results
   - tidy_mag_data.R: R script used to organize and analyze MAGs
 - intermediate_data/mags
   - barrnap_outputs: lists of MAGs containing 16S rRNA gene
+  - kbase_exports: a collection of directories containing medium- and high-quality MAGs
 - processed_data/tables
   - derep_mags_08302026.xlsx: MS Excel sheets containing the MAG information and nomenclatural assignments of high-quality MAGs
