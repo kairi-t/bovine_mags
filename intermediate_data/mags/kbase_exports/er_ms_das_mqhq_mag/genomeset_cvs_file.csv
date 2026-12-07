@@ -1,0 +1,2 @@
+Name,Genome Object ID,Scientific Name,Size,Source,Domain,Assembly Object ID,Features,Contigs,Percent GC,Genetic Code,Number of CDS,Number of gene,Number of Non-coding,Number of other,Number of rRNA,Number of tRNA
+bin.001.fasta_er_ms_das_mag.RAST,267635/307/1,unknown taxon,2744350,KBase,B,267635/251/1,unk,252,64.5,11,2506,0,71,2,0,0

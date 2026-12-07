@@ -1,0 +1,17 @@
+Name,Genome Object ID,Scientific Name,Size,Source,Domain,Assembly Object ID,Features,Contigs,Percent GC,Genetic Code,Number of CDS,Number of gene,Number of Non-coding,Number of other,Number of rRNA,Number of tRNA
+Bin.017.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/718/1,unknown taxon,1689858,KBase,U,266896/690/1,unk,161,38.9,11,1636,0,35,2,0,0
+Bin.005.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/721/1,unknown taxon,1261331,KBase,U,266896/670/1,unk,246,59.4,11,1338,0,8,2,0,0
+Bin.018.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/725/1,unknown taxon,1630933,KBase,U,266896/693/1,unk,213,43.9,11,1810,0,20,2,0,0
+Bin.010.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/733/1,unknown taxon,1057141,KBase,U,266896/683/1,unk,131,31.2,11,1093,0,29,2,0,0
+Bin.006.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/735/1,unknown taxon,1508767,KBase,U,266896/673/1,unk,287,38.0,11,1575,0,22,2,0,0
+Bin.019.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/736/1,unknown taxon,1080154,KBase,U,266896/695/1,unk,141,47.5,11,1263,0,32,2,0,0
+Bin.012.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/738/1,unknown taxon,1875060,KBase,U,266896/685/1,unk,121,37.7,11,1880,0,13,2,0,0
+Bin.015.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/740/1,unknown taxon,1658644,KBase,U,266896/686/1,unk,190,47.699999999999996,11,1825,0,19,2,0,0
+Bin.016.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/742/1,unknown taxon,902644,KBase,U,266896/687/1,unk,201,45.5,11,1027,0,26,2,0,0
+Bin.008.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/744/1,unknown taxon,1060619,KBase,U,266896/676/1,unk,235,36.4,11,1104,0,9,2,0,0
+Bin.014.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/746/1,unknown taxon,1872219,KBase,U,266896/689/1,unk,62,47.0,11,1878,0,21,2,0,0
+Bin.009.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/748/1,unknown taxon,1535768,KBase,U,266896/679/1,unk,253,45.2,11,1533,0,29,2,0,0
+Bin.001.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/751/1,unknown taxon,918672,KBase,U,266896/658/1,unk,175,42.4,11,975,0,18,2,0,0
+Bin.004.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/753/1,unknown taxon,2376896,KBase,U,266896/668/1,unk,121,37.0,11,2133,0,56,2,0,0
+Bin.003.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/754/1,unknown taxon,1144505,KBase,U,266896/664/1,unk,178,42.0,11,1250,0,37,2,0,0
+Bin.002.fasta_gf_ms_das_CheckM_MQHQ_mags.RAST,266896/758/1,unknown taxon,1462167,KBase,U,266896/660/1,unk,114,36.4,11,1378,0,15,2,0,0

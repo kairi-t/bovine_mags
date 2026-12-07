@@ -1,0 +1,3 @@
+Name,Genome Object ID,Scientific Name,Size,Source,Domain,Assembly Object ID,Features,Contigs,Percent GC,Genetic Code,Number of CDS,Number of gene,Number of Non-coding,Number of other,Number of rRNA,Number of tRNA
+Bin.001.fasta_pr_uc_das_CheckM_MQHQ_mags.RAST,267635/242/1,unknown taxon,1911548,KBase,B,267635/226/1,unk,234,38.6,11,2070,0,125,2,0,0
+Bin.002.fasta_pr_uc_das_CheckM_MQHQ_mags.RAST,267635/243/1,unknown taxon,2761071,KBase,B,267635/227/1,unk,541,49.1,11,2860,0,39,2,0,0
